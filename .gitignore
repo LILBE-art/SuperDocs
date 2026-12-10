@@ -1,0 +1,11 @@
+.env
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+*.db
+chroma_data/
+uploads/
+documents/
+*.pdf
