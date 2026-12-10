@@ -3,7 +3,7 @@
 Posez des questions en français sur vos PDF et obtenez des réponses accompagnées des fichiers et pages consultés. Les modèles tournent en local avec Ollama, sans clé API payante.
 
 ## Aperçu
-![Interface de SuperDocs](docs/interface.png)
+![Interface de SuperDocs](docs/interfac.png)
 
 ## Fonctionnalités
 - Import de plusieurs PDF, indexation en arrière-plan
