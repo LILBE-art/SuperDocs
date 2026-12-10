@@ -82,4 +82,4 @@ scripts/              prototypes d'exploration (hors application)
 **Bilal Chaoui**, élève ingénieur en informatique à Sup Galilée (diplôme 2027).
 À la recherche d'un stage de fin d'études de 6 mois en data à partir de mars 2027.
 
-Projet développé avec l'assistance d'une IA.
+ 
